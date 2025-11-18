@@ -1,0 +1,1 @@
+GrowAthlete is an Indian sports platform that helps young athletes create professional profiles, showcase their achievements, get discovered by coaches and sponsors, and access opportunities across 20+ sports. It supports athletes with performance tracking, community engagement, and mentorship so they can grow their sports careers.
